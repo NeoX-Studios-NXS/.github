@@ -1,2 +1,0 @@
-# .github
-NXS profile repo.
