@@ -20,4 +20,10 @@ This README is not final, and will be added to/modified as time progresses. Expe
 | [DrEzeanDev](https://github.com/DrEzeanDev)| Founder, studio head and lead programmer.|
 | [118811](https://github.com/118811Tkn)| Frontman & studio vice president.|
 | [JustJoey](https://github.com/1JustJoey)| Programmer (& cool dude).|
-| [XD Studios](https://droidtheawesome.is-a.dev/neoxd.html?)| Holder of our old X (It's the truth).|
+
+## Special Thanks
+|User| Role|
+|--|--|
+| [Kokiza](https://github.com/Kokiza7055)| Former member. Third founding member.|
+| [DroidTA](https://github.com/WrongWarp26)| Head of XD Studios. Ensured a largely peaceful dissolution between former collaborators.|
+| [XD Studios](https://droidtheawesome.is-a.dev/neoxd.html?)| Holder of our old X.|
